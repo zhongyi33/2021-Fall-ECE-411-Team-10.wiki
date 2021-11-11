@@ -1,1 +1,0 @@
-![](https://github.com/zhongyi33/2021-Fall-ECE-411-Team-10/blob/24ed72fd7ab69e40f76aa7da969da6efb0d65636/ECE411%20Team10%20Final%20%20Version%20of%20Project%20Schedule.pdf)
