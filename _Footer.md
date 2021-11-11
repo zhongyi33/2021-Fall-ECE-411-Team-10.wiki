@@ -12,3 +12,4 @@ week7；
 ![](https://github.com/zhongyi33/2021-Fall-ECE-411-Team-10/blob/231bc654d4ed8c9e075f853378941befd7eb5f91/level1%20.png)
 
 
+![](https://github.com/zhongyi33/2021-Fall-ECE-411-Team-10/blob/231bc654d4ed8c9e075f853378941befd7eb5f91/level%201%20key.png)
